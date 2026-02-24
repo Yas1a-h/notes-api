@@ -3,8 +3,9 @@
     "",
     "\\Controllers",
     "\\Data",
+    "\\DTOs",
     "\\Models"
   ],
-  "SelectedNode": "\\Controllers\\NotesController.cs",
+  "SelectedNode": "\\.gitignore",
   "PreviewInSolutionExplorer": false
 }
